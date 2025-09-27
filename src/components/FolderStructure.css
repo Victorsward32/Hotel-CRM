@@ -1,0 +1,58 @@
+.folder-structure {
+  padding-left: 15px;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  color: #222;
+}
+
+.folder-item {
+  margin: 4px 0;
+}
+
+.folder-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.folder-label:hover {
+  background-color: #f0f0f0;
+}
+
+.arrow {
+  font-size: 12px;
+  width: 12px;
+  display: inline-block;
+}
+
+.icon {
+  font-size: 16px;
+}
+
+.name {
+  flex: 1;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+}
+
+.action-btn {
+  font-size: 12px;
+  padding: 2px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.action-btn:hover {
+  background: #f9f9f9;
+  border-color: #999;
+}
